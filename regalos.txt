@@ -1,0 +1,308 @@
+{
+  "familia": [
+    {
+      "id": "jorge",
+      "nombre": "Jorge"
+    },
+    {
+      "id": "hermano2",
+      "nombre": "Sofia"
+    },
+    {
+      "id": "hermano3",
+      "nombre": "Benjamín"
+    },
+    {
+      "id": "hermana",
+      "nombre": "Samuel"
+    }
+  ],
+  "regalos": [
+    {
+      "id": "gift-1796235997539-91khi",
+      "personaId": "jorge",
+      "nombre": "Google Nest V2",
+      "descripcion": "Color negro preferentemente.",
+      "precio": 40000,
+      "imagen": "https://cl-cenco-pim-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/3840x0/filters:quality(75)/prd-cl/product-medias/b0e696c1-efe0-459d-8287-c6135d9cce11/MKOYX8T2HW/MKOYX8T2HW-1/1730093416241-MKOYX8T2HW-1-4.jpg",
+      "enlace": "",
+      "prioridad": "Alta",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796236086547-a79we",
+      "personaId": "hermano2",
+      "nombre": "Reloj Touch Inteligente",
+      "descripcion": "",
+      "precio": 0,
+      "imagen": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcR1ZZKDR9FR7amRQ3JZBxNSSp5R-fZeMNXNK9891qoKTUPm8dWCHNkYCNH-g671xoiMZboZMgcWPYYy0yvfwTC7Hmeu6gQ_RrrvbWOkSu5C9HzSAjbn3zCfrcW0hpxuqwvHTi1lDg&usqp=CAc",
+      "enlace": "",
+      "prioridad": "Alta",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796236138019-tp3yo",
+      "personaId": "hermano2",
+      "nombre": "Lápices y Plumones",
+      "descripcion": "",
+      "precio": 0,
+      "imagen": "https://media.falabella.com/falabellaCL/157909629_01/w=1500,h=1500,fit=cover",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796236178897-t6p88",
+      "personaId": "hermano2",
+      "nombre": "Cuadernos y Libretas",
+      "descripcion": "",
+      "precio": 0,
+      "imagen": "https://m.media-amazon.com/images/I/81HvryLOyOL.jpg",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796236227211-3m0b4",
+      "personaId": "hermano2",
+      "nombre": "2 Botellas de Borax",
+      "descripcion": "Activador para slime",
+      "precio": 0,
+      "imagen": "https://i5.walmartimages.cl/asr/4be6ca63-8e5d-453c-8436-44ce5e4e65b3.f1577d1fdabe8d3770d7871bd932071f.jpeg?odnHeight=612&odnWidth=612&odnBg=FFFFFF",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796236261539-5j0ka",
+      "personaId": "hermano2",
+      "nombre": "Scooter Eléctrico",
+      "descripcion": "",
+      "precio": 0,
+      "imagen": "https://www.ebest.cl/media/catalog/product/cache/6bb48f23a3f0dca94b54d3db3e9c396e/e/8/e8-rose-3.jpg",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796236271762-ixbad",
+      "personaId": "hermano2",
+      "nombre": "Patineta",
+      "descripcion": "",
+      "precio": 0,
+      "imagen": "https://cl-cenco-pim-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/792x1068/prd-cl/product-medias/b9f1d42e-a2d0-4944-ba2d-e355e83c108e/MK3J175L41/MK3J175L41-1/1786462822139-MK3J175L41-1-1.jpg",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796236437401-e4xy2",
+      "personaId": "hermano2",
+      "nombre": "Patines",
+      "descripcion": "Con ruedas en linea.",
+      "precio": 0,
+      "imagen": "https://http2.mlstatic.com/D_NQ_NP_760045-MLA105016279655_012026-O.webp",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796236457016-9qknq",
+      "personaId": "hermano2",
+      "nombre": "Ropa bonita",
+      "descripcion": "",
+      "precio": 0,
+      "imagen": "",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796236523222-kcn4c",
+      "personaId": "hermano2",
+      "nombre": "Zapatillas",
+      "descripcion": "",
+      "precio": 0,
+      "imagen": "https://img.kwcdn.com/product/fancy/228ea549-37b8-43df-882b-89ee58661acf.jpg?imageMogr2/auto-orient%7CimageView2/2/w/800/q/70/format/webp",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796236601796-txvto",
+      "personaId": "hermano2",
+      "nombre": "Carcasa para celular",
+      "descripcion": "Color Azul",
+      "precio": 0,
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3G1aZfcqqVzoO2W-jVz4OFpeFftE2TE2KCsAuoIM9Tf9ybMG3W8xODJY&s=10",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796236665210-xwf2y",
+      "personaId": "hermano2",
+      "nombre": "Polerón",
+      "descripcion": "",
+      "precio": 0,
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyx0QGnq1HyQJi7S5GombDSZgSwhqUTdCpRXUAIUnvfihiUw_hug_5R2M&s=10",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796236800304-kljcs",
+      "personaId": "hermano2",
+      "nombre": "Dulces de navidad",
+      "descripcion": "",
+      "precio": 0,
+      "imagen": "https://i0.wp.com/confiterialamundial.cl/wp-content/uploads/dulce-amanda-bastones-navidad-10u.jpg?resize=300%2C300&ssl=1",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796236983970-k7dfk",
+      "personaId": "hermano2",
+      "nombre": "Dumpling GIGANTE",
+      "descripcion": "",
+      "precio": 0,
+      "imagen": "https://http2.mlstatic.com/D_NQ_NP_789262-CBT105304511473_012026-O.webp",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796237050599-mko0h",
+      "personaId": "hermano2",
+      "nombre": "Squishis de gel",
+      "descripcion": "MUCHOS",
+      "precio": 0,
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRS4-dfriuBXvI0PbGCWN7mpnfONg1l3JGJU0VBIBxvBNZqSZGet3dmliH&s=10",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796237122294-vw8ul",
+      "personaId": "hermano2",
+      "nombre": "Permiso para hacer galletas de navidad",
+      "descripcion": "",
+      "precio": 0,
+      "imagen": "https://i.pinimg.com/736x/91/8a/e4/918ae41b1602f3326fb78689b6ad68f1.jpg",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796237147231-bqrnm",
+      "personaId": "hermano2",
+      "nombre": "Slime",
+      "descripcion": "",
+      "precio": 0,
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfzGl53RWJTy1yGHVDe0CgS3oaSpnMRum_DrajVaGL35EGyJBewpwfxnxu&s=10",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796237162767-14qoa",
+      "personaId": "hermano2",
+      "nombre": "Mini casatin",
+      "descripcion": "",
+      "precio": 0,
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-Uw_-qfO6OvjwC4OPvfiG0ZOI8KH9IkMH4NE9d2w_Fg&s=10",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796237215381-gpdky",
+      "personaId": "hermano2",
+      "nombre": "Regalos sorpresa",
+      "descripcion": "",
+      "precio": 0,
+      "imagen": "https://play-lh.googleusercontent.com/CmPIAmr2jtj6jc0FlllNUHXSvuozU5_KoeT0QyIV4gl-39wpf54AHn-v60RaaYgBvLmj_nKq7yFwXloNJyQM0A=w240-h480-rw",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796237382778-nlguc",
+      "personaId": "hermano3",
+      "nombre": "Moto",
+      "descripcion": "Sin cambios",
+      "precio": 0,
+      "imagen": "https://www.yamahamotos.cl/wp-content/uploads/2016/09/PW50_2025.png",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796237521920-njz89",
+      "personaId": "hermano3",
+      "nombre": "Auto RC",
+      "descripcion": "",
+      "precio": 0,
+      "imagen": "https://bateriasantiamo.cl/cdn/shop/files/Captura_de_pantalla_2026-06-08_a_la_s_11.56.27_p.m..png?v=1780977497",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796239037052-l43l9",
+      "personaId": "hermano3",
+      "nombre": "Scooter",
+      "descripcion": "",
+      "precio": 0,
+      "imagen": "https://www.abc.cl/dw/image/v2/BCPP_PRD/on/demandware.static/-/Sites-master-catalog/default/dw2499ea50/images/large/1CC26884756.jpg?sw=1200&sh=1200&sm=fit",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796239063306-4sj3o",
+      "personaId": "hermano3",
+      "nombre": "Patineta",
+      "descripcion": "",
+      "precio": 0,
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAGC7cEVU3kqS6Oo6UqlJYJED8hkRoy9oVnGPnN9_J68iFJPqW3YRgV8o&s=10",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796239108169-ik2g5",
+      "personaId": "hermano3",
+      "nombre": "Excavadora RC",
+      "descripcion": "",
+      "precio": 0,
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEJNRpothMhrUtjGax3U3nXk899WntVTRivCVlRZ4ytBP2nhWas9J_Sf9r&s=10",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796239182758-tv47e",
+      "personaId": "hermana",
+      "nombre": "Auto",
+      "descripcion": "Que se le puedan abrir las puertas",
+      "precio": 0,
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzIHwBezVvCkYLA_WTotty5iv6lDydlr95kFp2sCgGxQMRXLyF0cey3WPi&s=10",
+      "enlace": "",
+      "prioridad": "Alta",
+      "estado": "Pendiente"
+    },
+    {
+      "id": "gift-1796239286208-2zuej",
+      "personaId": "hermana",
+      "nombre": "Bicicleta",
+      "descripcion": "",
+      "precio": 0,
+      "imagen": "https://kugan.cl/cdn/shop/files/bicicleta-equilibrio-nino-2-en-1-kugan-dual-ride-12-black-orange.webp?v=1794577691",
+      "enlace": "",
+      "prioridad": "Media",
+      "estado": "Pendiente"
+    }
+  ]
+}\n
